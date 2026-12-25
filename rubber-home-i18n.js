@@ -36,9 +36,7 @@
       partners3Title: "Kamu ve ESG", partners3Text: "Belediyeler, çevre kurumları, organize sanayi bölgeleri, ESG fonları ve yeşil sanayi dönüşümü programları.",
       contactKicker: "İletişim", contactTitle: "Rejenere kauçuk, teknoloji veya tesis projenizi değerlendirelim", contactText: "Numune, teknik görüşme, kauçuk tozu tedariki, tesis yatırımı veya kamu/ESG iş birliği için NJGROUP ile iletişime geçebilirsiniz.", contactWhatsapp: "WhatsApp ile İletişime Geç",
       companyCardText: "Türkiye merkezli döngüsel kauçuk teknolojileri ve endüstriyel proje geliştirme platformu.",
-      tradeKicker: "Ek Ticaret Alanları", tradeTitle: "NJGROUP büyüyen ticaret ve hizmet portföyü", tradeText: "Rejenere kauçuk ana odağımızın yanında, NJGROUP Türkiye pazarına uygun endüstriyel ürünler, gıda makineleri, fuar hizmetleri ve yeni marka iş birliklerini aynı ticari platformda büyütür.",
-      tradeFoodTitle: "Gıda Makinaları", tradeFoodText: "Endüstriyel mutfak, sebze hazırlama, hamur ve makarna üretimi, vakum paketleme ve buharlı pişirme ekipmanları.",
-      tradeExpoTitle: "Fuar ve Organizasyon Hizmetleri", tradeExpoText: "Çinli üreticiler ve uluslararası markalar için Türkiye fuar katılımı, stand, tanıtım, B2B görüşme ve yerel operasyon desteği.",
+      tradeKicker: "Ek Ticaret Alanları", tradeTitle: "NJGROUP büyüyen ticaret ve hizmet portföyü", tradeText: "Rejenere kauçuk ana odağımızın yanında, Türkiye pazarı için yeni endüstriyel ürünler ve marka iş birlikleri geliştiriyoruz.",
       roadmap1: "Yakında: temizlik robotları", roadmap2: "çim biçme robotları", roadmap3: "yüksek sıcaklık temizlik makineleri", roadmap4: "yeni marka temsilcilikleri",
       floatSample: "Numune Talep Et", floatQuote: "Teklif Al"
     },
@@ -78,9 +76,7 @@
       partners3Title: "Public and ESG", partners3Text: "Municipalities, environmental institutions, organized industrial zones, ESG funds and green industrial transformation programs.",
       contactKicker: "Contact", contactTitle: "Let's evaluate your reclaimed rubber, technology or plant project", contactText: "Contact NJGROUP for samples, technical discussion, rubber powder supply, plant investment or public/ESG cooperation.", contactWhatsapp: "Contact via WhatsApp",
       companyCardText: "Türkiye-based circular rubber technology and industrial project development platform.",
-      tradeKicker: "Additional Trade Areas", tradeTitle: "NJGROUP's growing trade and service portfolio", tradeText: "Alongside reclaimed rubber as our main focus, NJGROUP grows industrial products, food machinery, exhibition services and new brand partnerships for the Türkiye market on one commercial platform.",
-      tradeFoodTitle: "Food Machinery", tradeFoodText: "Industrial kitchen, vegetable preparation, dough and pasta production, vacuum packaging and steam cooking equipment.",
-      tradeExpoTitle: "Exhibition and Organization Services", tradeExpoText: "Türkiye fair participation, booth, promotion, B2B meetings and local operation support for Chinese manufacturers and international brands.",
+      tradeKicker: "Additional Trade Areas", tradeTitle: "NJGROUP's growing trade and service portfolio", tradeText: "Reclaimed rubber remains our main focus. We are also developing new industrial products and brand partnerships for the Turkish market.",
       roadmap1: "Coming soon: cleaning robots", roadmap2: "lawn mowing robots", roadmap3: "high-temperature cleaning machines", roadmap4: "new brand representations",
       floatSample: "Request Sample", floatQuote: "Get Quote"
     },
@@ -120,9 +116,7 @@
       partners3Title: "Public et ESG", partners3Text: "Municipalités, institutions environnementales, zones industrielles, fonds ESG et programmes de transformation verte.",
       contactKicker: "Contact", contactTitle: "Évaluons votre projet de caoutchouc régénéré, technologie ou usine", contactText: "Contactez NJGROUP pour échantillons, discussions techniques, fourniture de poudre, investissement d'usine ou coopération publique/ESG.", contactWhatsapp: "Contacter via WhatsApp",
       companyCardText: "Plateforme basée en Türkiye pour les technologies circulaires du caoutchouc et le développement de projets industriels.",
-      tradeKicker: "Activités commerciales complémentaires", tradeTitle: "Portefeuille commercial et services en croissance de NJGROUP", tradeText: "En plus du caoutchouc régénéré, NJGROUP développe des produits industriels, machines alimentaires, services de salons et partenariats de marques pour le marché turc.",
-      tradeFoodTitle: "Machines alimentaires", tradeFoodText: "Cuisine industrielle, préparation de légumes, production de pâte et pâtes, emballage sous vide et cuisson vapeur.",
-      tradeExpoTitle: "Services salons et organisation", tradeExpoText: "Participation aux salons en Türkiye, stands, promotion, rencontres B2B et support local pour fabricants chinois et marques internationales.",
+      tradeKicker: "Activités commerciales complémentaires", tradeTitle: "Portefeuille commercial et services en croissance de NJGROUP", tradeText: "Le caoutchouc régénéré reste notre activité principale. Nous développons aussi de nouveaux produits industriels et des partenariats avec des marques pour le marché turc.",
       roadmap1: "Bientôt : robots de nettoyage", roadmap2: "robots tondeuses", roadmap3: "machines de nettoyage haute température", roadmap4: "nouvelles représentations de marques",
       floatSample: "Demander un échantillon", floatQuote: "Demander une offre"
     },
@@ -162,9 +156,7 @@
       partners3Title: "Öffentlich und ESG", partners3Text: "Kommunen, Umweltinstitutionen, organisierte Industriezonen, ESG-Fonds und grüne Industrieprogramme.",
       contactKicker: "Kontakt", contactTitle: "Lassen Sie uns Ihr Regeneratkautschuk-, Technologie- oder Werksprojekt bewerten", contactText: "Kontaktieren Sie NJGROUP für Muster, technische Gespräche, Gummipulverlieferung, Werksinvestitionen oder öffentliche/ESG-Kooperation.", contactWhatsapp: "Per WhatsApp kontaktieren",
       companyCardText: "In Türkiye ansässige Plattform für zirkuläre Kautschuktechnologien und industrielle Projektentwicklung.",
-      tradeKicker: "Zusätzliche Handelsbereiche", tradeTitle: "Wachsendes Handels- und Serviceportfolio von NJGROUP", tradeText: "Neben Regeneratkautschuk entwickelt NJGROUP auf einer kommerziellen Plattform Industrieprodukte, Lebensmittelmaschinen, Messeservices und neue Markenpartnerschaften für Türkiye.",
-      tradeFoodTitle: "Lebensmittelmaschinen", tradeFoodText: "Industrieküche, Gemüsevorbereitung, Teig- und Pasta-Produktion, Vakuumverpackung und Dampfkochgeräte.",
-      tradeExpoTitle: "Messe- und Organisationsservices", tradeExpoText: "Messebeteiligung in Türkiye, Stand, Promotion, B2B-Termine und lokale operative Unterstützung für chinesische Hersteller und internationale Marken.",
+      tradeKicker: "Zusätzliche Handelsbereiche", tradeTitle: "Wachsendes Handels- und Serviceportfolio von NJGROUP", tradeText: "Regeneratkautschuk bleibt unser Schwerpunkt. Daneben entwickeln wir neue Industrieprodukte und Markenpartnerschaften für den türkischen Markt.",
       roadmap1: "Demnächst: Reinigungsroboter", roadmap2: "Mähroboter", roadmap3: "Hochtemperatur-Reinigungsmaschinen", roadmap4: "neue Markenvertretungen",
       floatSample: "Muster anfragen", floatQuote: "Angebot erhalten"
     }
